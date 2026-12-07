@@ -41,6 +41,9 @@ Creation ID allocation is left up to the creator. However, here are some guideli
 ## `0x01xx_xxxx`
 * `0x0101_1ACE` [01 Space](./creations/01space.md)
   
+## `0x02xx_xxxx`
+* `0x0200_0000` [Generic Boards](./creations/generic.md)
+  
 ## `0x0Dxx_xxxx`
 * `0x0D10_C000` [VIDI](./creations/vidi.md)
 * `0x0D10_D000` [Hardkernel](./creations/hardkernel.md)
